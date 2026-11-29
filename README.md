@@ -10,6 +10,11 @@ This repository is for Computer Science 3, Grade 9 Lithium and Sir Kyle
 |Khaelle| Student A|[khaellemich](https://github.com/khaellemich)    |
 | Alex  | Student B|[AlexZ-Pagaran](https://github.com/AlexZ-Pagaran)|
 
+## Tools We Use
+  - VSCode
+  - GitHub
+  - Google
+
 ## Contact
 Ask us questions through the Issues tab.
 
@@ -17,8 +22,3 @@ Ask us questions through the Issues tab.
   - __How to properly collaborate online in github__
   - Learn to accept pull requests
   - Learn to communicate through github
-
-## Tools We Use
-•VSCode
-•GitHub
-•Google
