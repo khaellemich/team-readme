@@ -3,7 +3,7 @@
 This repository is for Computer Science 3, Grade 9 Lithium and Sir Kyle
 
 ## Table Of Contents
-[Members](##members)
+[Members](##Members)
 [Tools We Use](##ToolsWeUse)
 [Meeting Schedules](##MeetingSchedules)
 [Contact](##Contact)
