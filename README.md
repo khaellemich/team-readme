@@ -17,3 +17,8 @@ Ask us questions through the Issues tab.
   - __How to properly collaborate online in github__
   - Learn to accept pull requests
   - Learn to communicate through github
+
+## Tools We Use
+•VSCode
+•GitHub
+•Google
