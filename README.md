@@ -1,6 +1,6 @@
 # Gooselings
 ## About
-This repository is for our branching and merge conflict activity.
+This repository is for Computer Science 3, Lithium and Sir Kyle
 
 ## Members
 
