@@ -1,6 +1,6 @@
 # Gooselings
 ## About
-This repository is for our branching and merge conflict activity.
+Computer Science, Grade 9
 
 ## Members
 
