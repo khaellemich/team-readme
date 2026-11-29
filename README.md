@@ -1,6 +1,7 @@
 # Gooselings
 ## About
-Computer Science, Grade 9
+This repository is for Computer Science 3, Grade 9 Lithium and Sir Kyle
+
 
 ## Members
 
