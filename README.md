@@ -15,6 +15,13 @@ This repository is for Computer Science 3, Grade 9 Lithium and Sir Kyle
   - VSCode
   - Google
   - GitHub
+  
+## Meeting Schedules
+
+| Day  | Time   |Location                                  |
+|-------|----------|-------------------------------------------------|
+| 11/15/27 | 19:00 |  PSHS-SRC in Koronadal City, Canteen|
+| 12/23/27 | 13:00 | KCC mall of Gensan, Mang Inasal |
 
 ## Contact
 Ask us questions through the Issues tab.
